@@ -282,7 +282,7 @@
      ":scope > .callout"
     ],
     "todo": "Read the poem out loud. Then answer the question.",
-    "script": "[curious] Here's a poem by William Blake, written more than two hundred years ago. Read it out loud. Blake talks right to the tiger, as if it could listen and answer him. That's personification. Then answer the question: what is Blake asking the tiger?"
+    "script": "[curious] Here's a poem by William Blake, written more than two hundred years ago. Read it out loud. Blake talks right to the tiger and asks it a question, even though a tiger can't answer. Then answer the question: what is Blake asking the tiger?"
    },
    {
     "id": "morph",

@@ -36,7 +36,7 @@
   {
    "name": "Castle - Pillar 2",
    "type": "Pillar",
-   "why": "add two or more",
+   "why": "add two of these, so you have three pillars",
    "icon": "pillar2"
   },
   {
@@ -76,7 +76,7 @@
    "title": "Build it",
    "say": "step3",
    "howto": "move",
-   "text": "Press the **top button on your right controller** and click **Models**. Put the **pillars** in a row. Put one **book** at the foot of each pillar."
+   "text": "Press the **top button on your right controller** and click **Models**. Put **three pillars** in a row. Put one **book** at the foot of each pillar."
   },
   {
    "title": "Say it out loud",
@@ -89,7 +89,7 @@
    "title": "Snap and submit",
    "say": "step5",
    "submit": true,
-   "fits": "your pillars and the three books",
+   "fits": "your three pillars and the three books",
    "text": ""
   }
  ],
@@ -98,7 +98,7 @@
   "icon": "joy",
   "text": "Add a **Book - Joy**. Say the most joyful part of your reading year."
  },
- "points": "Your photo shows a row of pillars with a book at each one.",
+ "points": "Your photo shows a row of three pillars with a book at each one.",
  "mapday": {
   "say": "mapday",
   "intro": "No headset today? It’s Road Map Day. Read what each character did and tap the pillar it shows. Then finish two sentences about your year.",
