@@ -361,6 +361,24 @@ a{color:#1F6FA8;font-weight:700;}
 <!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
 
 
+  <!-- UNIT PREVIEW VIDEO: stays hidden until the video file loads -->
+  <section class="card" id="unit-preview" hidden>
+    <div class="card-head"><span class="ico">🎬</span><h2>Life in the Middle Ages in 1 Minute</h2><span class="tag">1:27 preview · Weeks 23 to 24</span></div>
+    <p>What your student reads, thinks about and practices each week, the words to know, and how the weeks connect, with a question to ask at dinner for every week.</p>
+    <video controls preload="metadata" playsinline style="display:block;width:100%;margin-top:10px;border-radius:12px;background:#0E1C42" aria-label="Preview of Life in the Middle Ages for families, Weeks 23 to 24">
+      <source src="videos/3ela-med-unit-preview.mp4" type="video/mp4">
+    </video>
+  </section>
+  <script>
+  (function () {
+    var card = document.getElementById('unit-preview');
+    var v = card && card.querySelector('video');
+    if (!v) return;
+    function show() { card.hidden = false; }
+    if (v.readyState >= 1) show(); else v.addEventListener('loadedmetadata', show);
+  })();
+  </script>
+
 <section class="howto">
 <h2>🧭 How the Lesson Pages Work</h2>
 <ul>
